@@ -93,7 +93,7 @@ question.answer_value > 5  ("integer")
              "val_type": "string",
              "val_right": "finished"
            },
-           "conditionable": "[[ref:favorite-color-assessment-reference]]",
+           "conditionable": "[[ref:favorite-color-assessment-reference]]"
          }
        ]
      }
