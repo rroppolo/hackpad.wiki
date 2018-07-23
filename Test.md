@@ -54,12 +54,25 @@ This JSON snippet goes inside the createquestion action, which is identified by 
 
 ### Step 5:  Add trigger_templates in createquestion action to register trigger on question and assessment references.
 
+A trigger template is made up of two sections, actions and conditions.  The actions array contains the id and type of any actions that will be run when the trigger is fired.  These actions can be of type WorkflowTemplate, WorkflowStepTemplate, or WorkflowStepActionTemplate (the latter two would be located within the scope of the current workflow template).  The actions in the array are run sequentially after the conditions are met and the trigger is fired.
+
+The conditions array contains each of the conditions that will need to be matched before a trigger is fired.  Each condition has a conditionable, identified by a unique slug.  The conditionable is the object upon which the condition will be evaluated, for example a question or assessment.  The triggers are attached to a reference object that is created by the register sections described above.  The reference object gives us a way to attach triggers to an object that has not yet been created, but will be created in the future.
+
+Each condition expression is described using the following attributes: "op", "attr", "val_type" and "val_right". These attributes work together to form an expression
+[val_right] [op] [current value of attr on conditionable]  (each side of the equation is cast to the val_type)
+For example:
+question.answer_value = "Blue" is the expression when op: "=", val_right: "Blue", "attr": "answer_value" and "val_type": "string".
+Another example could be:
+task.progress = "finished"  ("string")
+or
+question.answer_value > 5  ("integer")
+
 ```
  "trigger_templates": [
      {
        "actions": [
          {
-           "action_id": "a21272f7-44e3-4714-9fa3-e1ed2ffe5c9e",
+           "action_id": "f4187dac-4b05-4130-9efb-671c6d117d3b",
            "action_type": "WorkflowTemplate"
          }
        ],
