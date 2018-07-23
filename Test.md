@@ -6,22 +6,12 @@ Step 1: Create the assessment with the correct permissions using the standard wo
 
 The setup of the assessment, group permissions, questions, and answer options typically takes place before involving the engineers.
 
+<img width="889" alt="screen shot 2018-07-23 at 12 58 10 am" src="https://user-images.githubusercontent.com/4008333/43058091-b6f68c58-8e13-11e8-8f1b-846a160b4581.png">
 
+For the sake of this example, we will create a very simple assessment with one radio question.
+![image](https://user-images.githubusercontent.com/4008333/43058228-89bf098a-8e14-11e8-9218-35c9df8c7cf4.png)
 
-
-
-Example assessment:
-
-Favorite color assessment
--------------------------
-
-What is your favorite color?
-Blue
-Red
-Yellow
-
-Example trigger:
-When question answer is Blue and assessment is finished, trigger the "Favorite food assessment"
+The assessment will have one trigger.  When question answer is Blue and the assessment is finished, it will trigger another assessment to be assigned: the "Favorite food assessment"
 
 Step 1:
 
