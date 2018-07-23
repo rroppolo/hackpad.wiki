@@ -38,7 +38,7 @@ This JSON snippet goes inside the createassessment action, which has the slug "f
 }]
 ```
 
-###Step 4:  Create register block for question object.  
+### Step 4:  Create register block for question object.  
 
 This JSON snippet goes inside the createquestion action, which is identified by the slug "what-is-your-favorite-color".  This tells the automation engine to create a reference to the question object as identified by a unique slug, which can be used to attach triggers to it.  The slug we typically give to the reference object is the action slug plus the postfix "-reference".  For the createquestion action in this example, the reference slug is "what-is-your-favorite-color-reference".
 
@@ -52,7 +52,7 @@ This JSON snippet goes inside the createquestion action, which is identified by 
 }]
 ```
 
-###Step 3:  Add trigger_templates in createquestion action to register trigger on question and assessment references.
+### Step 5:  Add trigger_templates in createquestion action to register trigger on question and assessment references.
 
 ```
  "trigger_templates": [
