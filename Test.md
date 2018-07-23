@@ -26,7 +26,7 @@ Find the assessment id in the first line of JSON:
 
 ### Step 3: Create register block for assessment object.  
 
-This JSON snippet goes inside the createassessment action, which has the slug "favorite-color-assessment".  This tells the automation engine to create a reference to the object as identified by a unique slug, which can be used to attach triggers to it.  The slug we typically give to the reference object is the action slug plus the postfix "-reference".  For the createassessment action in this example, the reference slug is "favorite-color-assessment-reference".
+This JSON snippet goes inside the createassessment action, which has the slug "favorite-color-assessment".  This tells the automation engine to create a reference to the assessment object as identified by a unique slug, which can be used to attach triggers to it.  The slug we typically give to the reference object is the action slug plus the postfix "-reference".  For the createassessment action in this example, the reference slug is "favorite-color-assessment-reference".
 
 ```
 "register": [{
@@ -38,10 +38,11 @@ This JSON snippet goes inside the createassessment action, which has the slug "f
 }]
 ```
 
-Step 2:
+Step 4:  Create register block for question object.  
 
-Create register block for question object.  This goes inside the createquestion action.
+This JSON snippet goes inside the createquestion action, which is identified by the slug "what-is-your-favorite-color".  This tells the automation engine to create a reference to the question object as identified by a unique slug, which can be used to attach triggers to it.  The slug we typically give to the reference object is the action slug plus the postfix "-reference".  For the createassessment action in this example, the reference slug is "favorite-color-assessment-reference".
 
+```
 "register": [{
   "slug": "what-is-your-favorite-color-reference",
   "service": "ACTMD",
@@ -49,6 +50,7 @@ Create register block for question object.  This goes inside the createquestion 
   "object_type": "[[ref:what-is-your-favorite-color]::output['object_type']]",
   "object_updated_at": "[[ref:what-is-your-favorite-color]::output['object_updated_at']]"
 }]
+```
 
 Step 3:
 
