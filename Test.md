@@ -100,6 +100,12 @@ question.answer_value > 5  ("integer")
  ]
 ```
 
+![screen shot 2018-05-23 at 4 12 22 pm](https://user-images.githubusercontent.com/4008333/43578799-b8cc8fc0-9604-11e8-92c4-6488b0b96a69.png)
+
+![screen shot 2018-05-23 at 4 21 16 pm](https://user-images.githubusercontent.com/4008333/43578826-e2e3442a-9604-11e8-8786-02e6a286c1bd.png)
+
+
+![screen shot 2018-05-23 at 4 32 00 pm](https://user-images.githubusercontent.com/4008333/43578835-ef0a351a-9604-11e8-9145-b66b21b9e539.png)
 
 
 
